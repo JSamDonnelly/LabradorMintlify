@@ -42,7 +42,8 @@
               "projects/user-journeys",
               "projects/auditing-criteria",
               "projects/logging-issues",
-              "projects/audit-versions"
+              "projects/audit-versions",
+              "projects/sharing-proposals"
             ]
           },
           {
