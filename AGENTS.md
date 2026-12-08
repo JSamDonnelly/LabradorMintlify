@@ -116,13 +116,7 @@ reader sees **Advisory**, **Minor**, **Moderate**, **Serious**, and
 **Critical**. A brief quoting `high` is quoting the database, not the interface.
 Write the label.
 
-A project runs one of two methodologies, and each has its own vocabulary:
-
-- **WCAG**: a criterion is Pass, Fail, Not applicable, or Not tested.
-- **VPAT**: a criterion is Supports, Partially supports, Does not support,
-  Not applicable, or Not evaluated.
-
-Never mix the two sets in one sentence.
+Use the WCAG result labels shown in the interface.
 
 ## Adding a page
 
