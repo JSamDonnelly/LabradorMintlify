@@ -1,17 +1,17 @@
 ---
 title: "Exporting accessibility audit reports from Labrador"
 sidebarTitle: "Overview"
-description: "Generate HTML, VPAT DOCX, CSV, and Jira-ready reports from your Labrador audit. All formats are available on every plan; VPAT DOCX requires a VPAT project."
+description: "Export an HTML report, download a spreadsheet, or prepare tickets for Linear and Jira."
 ---
 
-Labrador can export your audit results in four formats. The right format depends on your audience, use interactive HTML for client presentations, a VPAT DOCX for formal procurement, and CSV or Jira CSV for developer handoffs and issue tracking. Every format is generated when you choose it from the **Export** menu in the project toolbar. CSV and DOCX files download straight away. The HTML report opens in a new browser tab, where you can read it, print it, or download it as a file.
+Choose **Export** in the project toolbar. Use HTML to share an audit with clients, standard CSV for a spreadsheet, or a tracker-specific CSV to import findings as tickets.
 
 ## Available export formats
 
 | Format | Best For | Plans |
 | --- | --- | --- |
 | Interactive HTML | Client presentations, stakeholder reports | All plans |
-| VPAT / DOCX | Formal procurement, accessibility conformance reporting | All plans (VPAT projects only) |
+| Linear CSV | Issue tracking in Linear | All plans |
 | Standard CSV | Developer handoffs, raw data in Excel/Sheets | All plans |
 | Jira-ready CSV | One-time import into Jira | All plans |
 | Live Jira sync | Ongoing two-way sync with Jira Cloud | Core, Plus, Enterprise |
@@ -32,13 +32,10 @@ Labrador can export your audit results in four formats. The right format depends
     - **CSV Export**, a flat spreadsheet of all logged issues
     - **Jira CSV Export**, issue titles and descriptions formatted for Jira's CSV import tool
 
-    VPAT projects show three report options above the two CSV items:
-
-    - **.docx**, a fully editable VPAT 2.5 DOCX file
-    - **HTML** and **HTML (VPAT style)**, two HTML versions of the report
+    - **Linear CSV export**, findings formatted for Linear’s CSV importer
   </Step>
   <Step title="Get the file">
-    **CSV Export**, **Jira CSV Export**, and **.docx** download to your device straight away. The HTML options open the report in a new browser tab. To keep a copy, select **Download HTML** at the top of the report, or **Print / Save PDF** to print it or save it as a PDF.
+    CSV files download to your device. HTML opens in a new tab. Choose **Download HTML** to keep a copy or **Print / Save PDF** for a printable report.
   </Step>
 </Steps>
 
@@ -49,9 +46,6 @@ Labrador can export your audit results in four formats. The right format depends
     A polished HTML report your clients can open in any browser. Includes testing information, an overview, screenshots and videos, clickable WCAG links, and navigation between sections.
   </Card>
 
-  <Card title="VPAT / DOCX" icon="file-word" href="/exports/vpat-docx">
-    A fully editable VPAT® 2.5 WCAG 2.2 conformance report exported as a DOCX file. Required for formal procurement submissions and government or enterprise vendor assessments.
-  </Card>
 
   <Card title="CSV & Jira CSV" icon="table" href="/exports/csv-and-jira">
     Export all logged issues as a standard CSV for Excel or Google Sheets, or as a two-column Jira CSV ready to import into a Jira project, no integration setup required.
@@ -61,7 +55,3 @@ Labrador can export your audit results in four formats. The right format depends
     Connect your Labrador project directly to Jira Cloud for automatic issue creation and two-way status and priority sync throughout your remediation cycle.
   </Card>
 </CardGroup>
-
-<Note>
-  VPAT / DOCX export is only available for projects created with the **VPAT® 2.5 – WCAG 2.2** methodology. Standard WCAG 2.2 AA projects support HTML and CSV exports only. The project methodology is set at creation and cannot be changed afterwards.
-</Note>

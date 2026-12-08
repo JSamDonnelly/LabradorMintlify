@@ -48,7 +48,6 @@
             "pages": [
               "exports/overview",
               "exports/html-reports",
-              "exports/vpat-docx",
               "exports/csv-and-jira"
             ]
           },
@@ -78,7 +77,7 @@
     "Audit versioning and retest workflows (v1.0 → v1.1 etc.)",
     "AI-assisted remediation suggestions powered by Claude Opus 5 via Chrome extension",
     "Jira Cloud integration with two-way status/priority sync",
-    "Professional exports: interactive HTML, DOCX/VPAT, CSV, and Jira-ready CSV",
+    "Professional exports: interactive HTML, CSV, and Jira-ready CSV",
     "Team collaboration with role-based permissions (view-only, developer, editor)",
     "Criterion-level comments and notifications for team members",
     "Custom fields and reusable custom field templates"
@@ -89,7 +88,7 @@
     "Criteria Overview — evaluate and mark WCAG success criteria Pass/Fail/N/A/Untested",
     "Issue Logger — document failures with description, severity, remediation status, and attachments",
     "Audit Versions — create retest versions (minor bump) or new audit versions (major bump)",
-    "Export — HTML report, CSV, Jira-ready CSV, VPAT DOCX",
+    "Export — HTML report, CSV, Jira-ready CSV",
     "Jira Integration — connect project to Jira Cloud, configure mappings and templates",
     "Chrome Extension (Labrador AI Accessibility Assistant) — capture live page HTML for AI remediation",
     "Team Management — invite members, assign roles, manage seats",

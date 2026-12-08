@@ -4,7 +4,7 @@ sidebarTitle: "Creating a project"
 description: "Set up a new Labrador accessibility audit project, choose a WCAG testing methodology, and add custom fields to match your workflow."
 ---
 
-A **project** in Labrador is the container for a complete accessibility audit. It holds every page and component and user journey you test, all WCAG criterion results, every logged issue, and any exported reports you generate. Before you start testing, you create a project and choose a testing methodology, that choice shapes the export formats available to you throughout the engagement.
+A **project** in Labrador is the container for a complete accessibility audit. It holds every page and component and user journey you test, all WCAG criterion results, every logged issue, and any exported reports you generate. Before you start testing, you create a project and choose the WCAG target you will test against.
 
 ## Create a project
 
@@ -18,44 +18,15 @@ A **project** in Labrador is the container for a complete accessibility audit. I
   <Step title="Enter a title and description">
     Type a clear **Project Title**, for example, the client name and site being tested. Add a brief description to help you and your teammates identify the project at a glance.
   </Step>
-  <Step title="Select a Testing Methodology">
-    Choose one of the two available methodologies from the dropdown:
-
-    - **WCAG 2.2 AA Testing**, for standard accessibility audits
-    - **VPAT® 2.5 – WCAG 2.2**, for formal conformance reporting with VPAT DOCX output
+  <Step title="Choose a WCAG target">
+    Choose the WCAG version and conformance level for this audit.
   </Step>
   <Step title="Click Create Project">
     Click **Create Project** to save your new project and open its dashboard. You can start adding pages and components immediately.
   </Step>
 </Steps>
 
-<Warning>
-  The testing methodology cannot be changed after the project is created. If you need a `.docx` VPAT output to deliver to a client, select **VPAT® 2.5 – WCAG 2.2** before clicking Create Project, you cannot switch methodologies later.
-</Warning>
-
-## Choosing a methodology
-
-Both methodologies test against the same WCAG 2.2 criteria at Levels A and AA. The difference lies in the report formats each makes available.
-
-<CardGroup cols={2}>
-  <Card title="WCAG 2.2 AA Testing" icon="clipboard-check">
-    The standard choice for most accessibility audits. Use this methodology when your deliverable is a practical audit report rather than a formal conformance statement.
-
-    **Available exports:** HTML report, CSV, Jira CSV
-  </Card>
-
-  <Card title="VPAT® 2.5 – WCAG 2.2" icon="file-contract">
-    A stricter workflow for teams that want to record results in VPAT terminology (Supports, Partially Supports, Does Not Support, and so on) across multiple pages and push those results into a VPAT WCAG Edition template automatically.
-
-    Most testers find it easier to run their normal rounds of testing first and author the VPAT document by hand at the end. Only pick this methodology if your process is already built around VPAT-native reporting.
-
-    **Available exports:** HTML report, CSV, Jira CSV, and VPAT DOCX
-  </Card>
-</CardGroup>
-
-<Info>
-  If you are unsure, pick **WCAG 2.2 AA Testing**. It fits almost every engagement, including most cases where a VPAT is the eventual deliverable, you can complete your testing here and then write the VPAT yourself against the results. Reach for **VPAT® 2.5 – WCAG 2.2** only when you specifically want to record findings in VPAT conformance terms as you test and generate the VPAT DOCX directly from the tool.
-</Info>
+The WCAG target is set when you create the project.
 
 ## Adding custom fields
 

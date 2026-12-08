@@ -17,13 +17,11 @@ This guide walks you through everything you need to run your first accessibility
 
     1. Enter a **Project Title**, for example, the client name or site being tested.
     2. Add an optional **Description** to give the project context.
-    3. Choose a **Testing Methodology** from the dropdown:
-       - **WCAG 2.2 AA Testing**, the standard choice for most audits
-       - **VPAT® 2.5 – WCAG 2.2**, required if you need a `.docx` VPAT output
+    3. Choose the **WCAG target** for the audit.
     4. Click **Create Project**.
 
     <Warning>
-      Choose your Testing Methodology carefully, this setting **cannot be changed** after the project is created. If you need to produce a `.docx` VPAT document, select the VPAT methodology before you click Create.
+      You can only choose the WCAG target when creating the project.
     </Warning>
   </Step>
   <Step title="Add a page or component">
@@ -58,8 +56,8 @@ This guide walks you through everything you need to run your first accessibility
 
     - **HTML**, an interactive, client-ready report with embedded media, clickable WCAG links, and a developer-focused "Show Failures Only" view
     - **CSV**, a detailed flat export for use in spreadsheets or custom workflows
+    - **Linear CSV**, findings formatted for import as individual or grouped Linear tickets.
     - **Jira CSV**, a file formatted for direct import into Jira (available on all plans)
-    - **PDF / Word (VPAT)**, a VPAT® 2.5 Word document, available only for projects created with the VPAT methodology
 
     Your report is generated instantly from the audit data you've collected.
   </Step>
@@ -102,6 +100,6 @@ To get it, look for the **Sample Project** button on the Projects dashboard, nex
   </Card>
 
   <Card title="Export Reports" icon="file-export" href="/exports/overview">
-    Explore all export formats, HTML, VPAT/DOCX, CSV, and Jira-ready CSV, in detail.
+    Explore all export formats, HTML, CSV, and Jira-ready CSV, in detail.
   </Card>
 </CardGroup>
