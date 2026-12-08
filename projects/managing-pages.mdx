@@ -21,7 +21,7 @@ This page covers adding and organising pages and components. For user journeys, 
     Type a descriptive **Name** for the item, for example, `Homepage`, `Product Listing Page`, or `Navigation Header`. Use a name that makes it immediately clear what is being tested.
   </Step>
   <Step title="Provide a URL">
-    Enter the full **URL** of the page or component. The URL is required if you plan to generate remediation recommendations via the Labrador Chrome extension, Labrador uses it to open the exact page when generating recommendations.
+    Enter the full **URL** of the page or component. The Chrome extension uses this URL to open the correct page for axe scans.
   </Step>
   <Step title="Upload a screenshot (optional)">
     Optionally upload a **Screenshot** of the page or component to help you and your teammates visually identify it during testing. This is especially useful when you have multiple items with similar names.
@@ -30,10 +30,6 @@ This page covers adding and organising pages and components. For user journeys, 
     Click **Create** to add the item to your project. It will appear in the project view and is ready to audit immediately.
   </Step>
 </Steps>
-
-<Tip>
-  Always enter a valid URL for each page and component. The Labrador Chrome extension uses this URL to navigate directly to the page when you request a remediation recommendation from an issue. Without a URL, the recommendation feature will not work for that item.
-</Tip>
 
 <Note>
   User journeys are added from the same **\+ Add** menu, but a journey is built out of ordered steps rather than added as a single item. [User journeys](/projects/user-journeys) is the full walkthrough, from naming the journey to adding, reordering, and testing its steps.

@@ -1,22 +1,17 @@
 ---
-title: "Labrador Chrome extension: axe scans and remediation recommendations"
+title: "Labrador Chrome extension"
 sidebarTitle: "Chrome extension"
-description: "Capture live page HTML with the Labrador Chrome extension and generate accessibility remediation guidance for your issues using Claude Opus 5.5."
+description: "Run axe scans from Labrador and check the live page from the extension’s side panel."
 ---
 
-The Labrador Chrome extension bridges the gap between your audit in Labrador and the live page you are testing. It supports three workflows:
+The Labrador Chrome extension bridges the gap between your audit in Labrador and the live page you are testing. It supports two workflows.
 
 - **axe automated scanning**, run an axe scan against the page you are testing and let Labrador map each finding to the correct WCAG criterion as an issue.
-- **Remediation recommendations**, click a specific element on the page to capture its HTML and generate developer-ready fix suggestions from Claude Opus 5.5, an AI model from Anthropic.
 - **Page checks**, a side panel of quick visual checks you can run on any page you have open. See [Page checks in the side panel](#page-checks-in-the-side-panel).
 
-Scans and recommendations both depend on the URL set on the Page, Component, or User Journey you are testing. Set a valid URL on every item in your project wherever you can, the extension uses it to open the exact page for scans and captures, and other features like remediation recommendations depend on it too.
+Axe scans require a valid URL on the page, component, or user journey you are testing. The extension uses that URL to open the exact page for the scan.
 
-The extension runs in Chromium browsers, so do your auditing in Chrome or Edge. In Firefox, Safari, or another non-Chromium browser, Labrador shows a **Needs Chrome or Edge** note where the install link would be, and asking for a recommendation shows **Chrome or Edge required**.
-
-<Note>
-  The remediation recommendations feature is currently in **beta**. Before using the extension on a page, component, or user journey, make sure a valid URL is set on that item in your Labrador project.
-</Note>
+The extension runs in Chromium browsers, so do your auditing in Chrome or Edge. In Firefox, Safari, or another non-Chromium browser, Labrador shows a **Needs Chrome or Edge** note where the install link would be.
 
 ## Installing the extension
 
@@ -81,7 +76,7 @@ You can run the scan on a page more than once, for example after a fix. A findin
 - If the message says the extension could not be reached, check that it is installed, enabled, and allowed on the site, then refresh the page and try again.
 
 <Tip>
-  Automated scanning catches roughly 30 to 50 percent of accessibility issues on a typical page. Use the axe scan as a fast first pass, then work through the remaining criteria manually and use remediation recommendations to help draft fixes for anything the scan surfaces.
+  Automated scanning catches roughly 30 to 50 percent of accessibility issues on a typical page. Use the axe scan as a fast first pass, then work through the remaining criteria manually.
 </Tip>
 
 ## Page checks in the side panel
@@ -107,75 +102,11 @@ To use them:
 3. Select a finding in the list to jump to it on the page.
 4. Turn the check off to clear its outlines.
 
-Page capture and automated scans still start from your audit in Labrador, not from the side panel. The panel's **Open Labrador** link takes you back there.
-
-## Generating a remediation recommendation
-
-Follow these steps each time you want to generate remediation guidance for a specific issue.
-
-<Steps>
-  <Step title="Create an issue with a clear description">
-    In your Labrador project, open the failing criterion on the relevant page or component. Under **Add New Issue**, write a detailed description of the accessibility problem, be specific about what is wrong and who is affected. The quality of your description directly influences the quality of the recommendation.
-  </Step>
-  <Step title="Click Get Recommendations (beta)">
-    Below the **Remediation Help** field, click **Get Recommendations (beta)**. Labrador will prepare to capture HTML from the live page.
-  </Step>
-  <Step title="Navigate to the target page">
-    A prompt will direct you to navigate to the page being tested. The extension uses the URL you set on the Page/Component in Labrador to guide you to the correct location.
-  </Step>
-  <Step title="Click the element causing the issue">
-    On the live page, click the specific element that is causing the accessibility problem. If needed, you can first click to select the surrounding context (such as a section or form) and then click the problem element itself.
-  </Step>
-  <Step title="The extension captures the element's HTML">
-    The Labrador extension captures the selected element's HTML and sends it back to Labrador automatically. You will be returned to the Labrador interface.
-  </Step>
-  <Step title="Labrador generates the recommendation">
-    Labrador processes your issue description, the captured HTML, and the WCAG criterion to generate a suggested fix. The recommendation appears under **Remediation Help** in the issue form within a few seconds.
-  </Step>
-  <Step title="Review and edit before using in your report">
-    Read the generated guidance carefully. Edit, expand, or correct it as needed before saving the issue or including the recommendation in an exported report.
-  </Step>
-</Steps>
-
-## What a recommendation includes
-
-The recommendation Claude Opus 5.5 produces is designed to give developers the context they need to fix the issue without requiring additional back-and-forth.
-
-<CardGroup cols={2}>
-  <Card title="Root Cause Identification" icon="magnifying-glass">
-    The model analyses the captured HTML and identifies the specific part of the code responsible for the accessibility failure, such as a missing label, incorrect ARIA role, or skipped heading level.
-  </Card>
-
-  <Card title="Code-Level Fix Suggestions" icon="code">
-    The recommendation includes concrete, actionable changes, for example, adding `aria-label="Search"` to an unlabelled button, or correcting a heading hierarchy by changing an `<h4>` to an `<h2>`.
-  </Card>
-
-  <Card title="WCAG Context" icon="book-open">
-    The recommendation explains why the suggested change addresses the specific WCAG criterion that failed, giving developers the reasoning they need to understand the requirement and apply it consistently elsewhere in the codebase.
-  </Card>
-
-  <Card title="Scoped to Your Element" icon="crosshairs">
-    Because the recommendation is generated from the actual HTML you captured rather than a generic description, the guidance is specific to the component you are testing rather than a boilerplate explanation of the rule.
-  </Card>
-</CardGroup>
-
-<Tip>
-  A clear, specific issue description consistently produces better recommendations. Before clicking **Get Recommendations (beta)**, describe what the problem is, where it occurs on the page, and which group of users is affected, for example: "The search button has no accessible name. Screen reader users cannot determine its purpose when navigating by button." The more context you provide, the more targeted the output will be.
-</Tip>
-
-## Reviewing recommendations
-
-Always review generated recommendations before sharing them with developers or including them in exported reports.
-
-Claude Opus 5.5 is capable of producing high-quality, technically accurate remediation guidance in most cases, but it can occasionally misidentify the root cause, suggest a fix that does not account for your specific codebase structure, or produce guidance that needs adaptation to fit your project's conventions. You are responsible for the accuracy of the remediation guidance that appears in your reports.
-
-<Warning>
-  AI-generated content is a starting point, not a final answer. Treat each recommendation as a first draft: verify that the suggested code change actually resolves the issue, check that it does not introduce new problems, and adjust the wording to match your organization's reporting style before sending it to a development team.
-</Warning>
+Automated scans start from your audit in Labrador, not from the side panel. The panel's **Open Labrador** link takes you back there.
 
 ## Requirements
 
-Before using the Chrome extension and remediation recommendations, confirm that all of the following conditions are met:
+Before running an axe scan from Labrador, check these requirements.
 
 <CardGroup cols={2}>
   <Card title="Chrome or Edge" icon="chrome">
@@ -183,18 +114,15 @@ Before using the Chrome extension and remediation recommendations, confirm that 
   </Card>
 
   <Card title="Extension Installed" icon="puzzle-piece">
-    The Labrador Accessibility Assistant extension must be installed and active in Chrome or Edge before you click **Get Recommendations (beta)**.
+    The Labrador Accessibility Assistant extension must be installed and active in Chrome or Edge before you start a scan.
   </Card>
 
   <Card title="Valid URL on the Page/Component/User Journey" icon="link">
-    The Page, Component, or User Journey record in your Labrador project must have a valid URL set. Without it, the extension cannot navigate to the correct page for axe scans or HTML capture. Setting a URL on every item is the single most important step for getting full value from the extension.
+    The Page, Component, or User Journey record in your Labrador project must have a valid URL set. Without it, the extension cannot navigate to the correct page for axe scans. Setting a URL on every item is the single most important step for getting full value from the extension.
   </Card>
 
-  <Card title="Filled-In Issue Description" icon="pen-to-square">
-    You must write an issue description before generating a recommendation. The model uses your description as context for the guidance it produces.
-  </Card>
 </CardGroup>
 
 <Info>
-  The page you are testing must be open and loaded in your browser. The extension captures HTML from your active browser session, so it can access any page you have already loaded, including pages behind authentication, as long as you are currently signed in. It cannot access pages that you have not loaded or that require authentication you have not completed in that browser session.
+  The page you are testing must be open and loaded in your browser. For pages behind a sign-in, sign in to the site in the browser session where you are running the scan.
 </Info>
