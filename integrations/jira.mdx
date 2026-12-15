@@ -7,12 +7,12 @@ description: "Connect Labrador to Jira Cloud to automatically create tickets for
 The Jira integration eliminates the copy-paste handoff between your accessibility audit and your development team's workflow. Once connected, every issue you log in Labrador is automatically created as a ticket on your Jira board. Status and priority changes can sync between the two tools, so neither system falls out of step with the other.
 
 <Note>
-  The Jira integration is available on the **Core**, **Plus**, and **Enterprise** plans. It is not available on the Free plan. If you are on the Free plan, you can still export a Jira-ready CSV file, see [Jira CSV Export (without integration)](#jira-csv-export-without-integration) below.
+  The Jira integration is available on the **Core**, **Plus**, and **Enterprise** plans. It is not available on the Free plan. A project follows the plan of the person who owns it, so if the owner's plan does not include Jira, syncing is off for everyone working on that project, see [When the plan does not include Jira](#when-the-plan-does-not-include-jira). If you are on the Free plan, you can still export a Jira-ready CSV file, see [Jira CSV Export (without integration)](#jira-csv-export-without-integration) below.
 </Note>
 
 ## Connecting your project to Jira
 
-You need edit access to the Labrador project and an Atlassian account with permission to create issues in the target Jira project.
+You need edit access to the Labrador project and an Atlassian account with permission to create and edit issues in the target Jira project.
 
 <Steps>
   <Step title="Open your Labrador project">
@@ -82,6 +82,21 @@ Labrador maintains a live connection with Jira throughout the life of your proje
 <Accordion title="Jump to the connected board">
   Use the **Open in JIRA** link on the integration card to navigate directly to the connected Jira board at any time.
 </Accordion>
+
+<Accordion title="If Jira rejects a sync for permissions">
+  When Jira refuses a sync because the connected account is not allowed to make the change, the issue tells you that the connected Jira account needs permission to create and edit issues in the mapped Jira project, and links you to the project's Jira settings. Ask your Jira administrator to grant those permissions, or reconnect Labrador with an Atlassian account that already has them.
+</Accordion>
+
+## When the plan does not include Jira
+
+Jira follows the plan of the person who owns the project, not the plan of whoever is working in it. If the owner's plan does not include Jira, syncing stops for the whole project.
+
+- Issues stop showing their sync state. There are no pending or failed sync badges, and no **Retry** button.
+- An issue shows **Jira sync is off on this plan** instead. If you own the project, the notice links you to your plan options. If you are a teammate on someone else's project, it tells you to ask the owner.
+- Any issue still waiting to sync when the owner's plan changes is reset to not synced, normally within 10 to 15 minutes. Retrying a sync while the project is in this state is refused.
+- Tickets already created in Jira stay where they are. Deleting an issue in Labrador no longer closes the Jira ticket linked to it.
+
+To start syncing again, the project owner needs a plan that includes Jira. See [Plans and pricing](/plans-and-pricing).
 
 ## Jira CSV export (without integration)
 
