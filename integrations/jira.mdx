@@ -7,12 +7,12 @@ description: "Connect Labrador to Jira Cloud to automatically create tickets for
 The Jira integration eliminates the copy-paste handoff between your accessibility audit and your development team's workflow. Once connected, every issue you log in Labrador is automatically created as a ticket on your Jira board. Status and priority changes can sync between the two tools, so neither system falls out of step with the other.
 
 <Note>
-  The Jira integration is available on the **Core**, **Plus**, and **Enterprise** plans. It is not available on the Free plan. If you are on the Free plan, you can still export a Jira-ready CSV file, see [Jira CSV Export (without integration)](#jira-csv-export-without-integration) below.
+  The Jira integration is available on the **Core**, **Plus**, and **Enterprise** plans. Availability follows the **project owner's** plan, not your own, so everyone working on a project sees the same thing. If the owner is on the Free plan, the **JIRA Integration** section shows a locked preview asking you to have the owner upgrade, rather than controls you could not use. A Jira-ready CSV export is available on every plan, see [Jira CSV Export (without integration)](#jira-csv-export-without-integration) below.
 </Note>
 
 ## Connecting your project to Jira
 
-You need edit access to the Labrador project and an Atlassian account with permission to create issues in the target Jira project.
+You need edit access to the Labrador project and an Atlassian account with permission to create issues in the target Jira project. The project owner's plan has to include the integration.
 
 <Steps>
   <Step title="Open your Labrador project">
@@ -90,6 +90,12 @@ Every Labrador plan, including Free, can export a Jira-ready CSV, no live integr
 <Info>
   The Jira CSV export is formatted specifically for Jira's CSV import tool. Open your project, click the **Export** dropdown, and select **Jira CSV Export**. Your development team can import the file directly into their Jira project without any reformatting. For full details on all export formats, see [CSV & Jira Exports](/exports/csv-and-jira).
 </Info>
+
+## If the plan stops including the integration
+
+A project can stay connected to Jira after the owner's plan no longer includes the integration. When that happens, the **JIRA Integration** section shows a notice telling you the connection cannot be changed or repaired, and the controls for reconnecting, repairing, and pushing a page's existing issues to Jira are no longer offered.
+
+Anyone with edit access can still disconnect, so you can stop syncing at any point. To manage the connection again, the project owner needs to return to a plan that includes the integration.
 
 ## Disconnecting
 
